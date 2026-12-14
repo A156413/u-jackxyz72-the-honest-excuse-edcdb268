@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Sorry it's late: I spent two days polishing the easy 90%, "
-    "then met the actual job hiding in the last 10%."
+    "Sorry it's late: I finished the easy 90% in an hour, then spent "
+    "two days discovering the last 10% contained the other 90% of "
+    "the job — and most of my dignity."
 )
 
 
